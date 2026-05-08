@@ -1,0 +1,14 @@
+# Build output
+build_core/
+release/
+__pycache__/
+*.pyc
+
+# SketchUp SDK (large binary, not source)
+SDK_WIN_x64_*/
+
+# Distribution payload (binaries)
+Payload/
+
+# Zip package
+Core.zip
